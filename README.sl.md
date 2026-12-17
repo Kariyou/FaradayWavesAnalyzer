@@ -9,7 +9,7 @@
 Faradayevi valovi so stoječi valovi, ki nastanejo na prosti gladini kapljevine, kadar posodo tresemo v navpični smeri. Michael Faraday jih je opisal leta 1831.
 
 <p align="center">
-  <img src="faraday_sketch.svg" alt="Stranski pogled na tresočo se posodo s stoječim valom na vodni gladini" width="600">
+  <img src="faraday_sketch.sl.svg" alt="Stranski pogled na tresočo se posodo s stoječim valom na vodni gladini" width="600">
   <br>
   <em>Shematski stranski pogled (ni v merilu). Polna in črtkana črta: gladina z zamikom polovice valovne periode (1/f).</em>
 </p>
