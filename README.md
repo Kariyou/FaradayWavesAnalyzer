@@ -35,7 +35,15 @@ where $\eta$ is the surface height, $J_m$ is a Bessel function and $m$ counts th
 - Polar unwrapping and angular Fourier spectrum
 - Export of the figure (PNG) and peak data (CSV)
 
-## Installation
+## Download
+
+### Windows
+
+[Download WaveLab](https://github.com/Kariyou/FaradayWavesAnalyzer/releases/latest)
+
+Unzip and run `WaveLab.exe`. If you get Windows warning, click "More info" and then "Run anyway".
+
+## Source installation
 
 Requires Python 3 with Tkinter (included in the standard Windows installer).
 
